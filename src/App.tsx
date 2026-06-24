@@ -85,7 +85,7 @@ export default function App() {
 
           {/* Botões de Ação */}
           <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
-            <a href="https://pay.cakto.com.br/stsrhnd_800077" target="_blank" rel="noopener noreferrer" onClick={trackInitiateCheckout} className="px-8 py-3.5 rounded-full bg-gradient-to-r from-red-600 to-yellow-600 text-white font-semibold hover:opacity-90 transition-all shadow-[0_0_20px_rgba(220,38,38,0.4)] flex items-center justify-center gap-2">
+            <a href="https://go.perfectpay.com.br/PPU38CQDEP7" target="_blank" rel="noopener noreferrer" onClick={trackInitiateCheckout} className="px-8 py-3.5 rounded-full bg-gradient-to-r from-red-600 to-yellow-600 text-white font-semibold hover:opacity-90 transition-all shadow-[0_0_20px_rgba(220,38,38,0.4)] flex items-center justify-center gap-2">
               Quero Maximizar meus Lucros Hoje <ArrowUpRight size={18} />
             </a>
             <a href="#processo-simples" className="px-8 py-3.5 rounded-full border border-white/20 bg-white/5 hover:bg-white/10 text-white font-medium transition-colors flex items-center justify-center">
@@ -521,7 +521,7 @@ export default function App() {
               <p className="text-[10px] text-gray-500 mt-4 uppercase tracking-wider font-bold">Assinatura Mensal • Cancele quando quiser</p>
             </div>
             
-            <a href="https://pay.cakto.com.br/stsrhnd_800077" target="_blank" rel="noopener noreferrer" onClick={trackInitiateCheckout} className="w-full py-4 rounded-xl bg-gradient-to-r from-red-600 to-yellow-600 text-white font-bold text-lg hover:opacity-90 transition-all shadow-[0_0_20px_rgba(220,38,38,0.4)] flex items-center justify-center gap-2 hover:scale-[1.02]">
+            <a href="https://go.perfectpay.com.br/PPU38CQDEP7" target="_blank" rel="noopener noreferrer" onClick={trackInitiateCheckout} className="w-full py-4 rounded-xl bg-gradient-to-r from-red-600 to-yellow-600 text-white font-bold text-lg hover:opacity-90 transition-all shadow-[0_0_20px_rgba(220,38,38,0.4)] flex items-center justify-center gap-2 hover:scale-[1.02]">
               Assinar Agora <ArrowUpRight size={20} />
             </a>
           </div>
@@ -591,7 +591,7 @@ export default function App() {
               },
               {
                 question: 'Como recebo o acesso?',
-                answer: 'Assim que seu pagamento for confirmado via Cakto, você receberá imediatamente no seu e-mail de cadastro o acesso à plataforma e as instruções de login, e será contatado no WhatsApp pelo nosso time.'
+                answer: 'Assim que seu pagamento for confirmado via PerfectPay, você receberá imediatamente no seu e-mail de cadastro o acesso à plataforma e as instruções de login, e será contatado no WhatsApp pelo nosso time.'
               }
             ].map((faq, index) => (
               <div 
@@ -633,7 +633,7 @@ export default function App() {
           <p className="text-lg md:text-xl text-white/90 max-w-2xl mb-10 leading-relaxed drop-shadow">
             Pare de perder dinheiro com taxas desnecessárias e margens espremidas. Assuma o controle do seu lucro hoje mesmo com a inteligência da Yuanware.
           </p>
-          <a href="https://pay.cakto.com.br/stsrhnd_800077" target="_blank" rel="noopener noreferrer" onClick={trackInitiateCheckout} className="px-10 py-4 rounded-full bg-white text-red-600 font-bold text-lg hover:bg-gray-100 hover:scale-105 transition-all shadow-[0_0_40px_rgba(255,255,255,0.4)] flex items-center justify-center gap-2">
+          <a href="https://go.perfectpay.com.br/PPU38CQDEP7" target="_blank" rel="noopener noreferrer" onClick={trackInitiateCheckout} className="px-10 py-4 rounded-full bg-white text-red-600 font-bold text-lg hover:bg-gray-100 hover:scale-105 transition-all shadow-[0_0_40px_rgba(255,255,255,0.4)] flex items-center justify-center gap-2">
             Quero Maximizar meus Lucros Hoje <ArrowUpRight size={20} />
           </a>
         </div>
